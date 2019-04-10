@@ -5,7 +5,6 @@
 ---
 
 ## Info
-**Project Directory: `121.48.165.31:/data/huze/Fs.subjects`**
 
 There **273 fMRI scans** but only **212 T1 scans** in the MRS dataset, the subject which is missing its T1 scan can't be preprocess by FS-FAST.
 Ignoring these subjects:
@@ -888,7 +887,7 @@ python3 copy.py fsfast-functional/ FunImg/
 ```
 
 :::info
-**Note**: **FS-FAST project directory** saved at `121.48.165.31:/data/huze/FsFastFunctional` as blow:
+**Note**: **FS-FAST project directory** saved at `/data/huze/FsFastFunctional` as blow:
 ![](https://i.imgur.com/XEfGXDM.png)
 ![](https://i.imgur.com/C38W7Qg.png)
 :::
