@@ -95,7 +95,6 @@ for atlas_filename in atlas_list:
 ```
 
 Plotting the results at Lausanne scale 250
-Code for plotting temporarily available at http://121.48.165.31:8888/notebooks/Untitled13.ipynb?kernel_name=python3#
 
 - correlation matrix
 ![](https://i.imgur.com/nDaf2ZS.png)
@@ -242,7 +241,6 @@ Since the functional connectivity (the graph) and the anatomical properties (the
 **Note**: the map between label ID and label name for Lausanne can be downloaded at https://github.com/mattcieslak/easy_lausanne/blob/master/data/parcellation/lausanne2008/ParcellationLausanne2008.xls , but the `.xlsx` form in my code is not exactly the same as this `.xlsx` form
 :::
 
-Code for features mapping temporarily available at http://121.48.165.31:8888/notebooks/map_node_feature.ipynb#
 ```python
 
 # coding: utf-8
