@@ -4,12 +4,6 @@
 
 ---
 
-:::info
-**Project Directory: `121.48.165.31:/data/huze/HX_SCH`**
-:::
-
----
-
 ## DICOM to NIfTI conversion
 
 SCH images were stored in the complicated DICOM format. [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferWiki) expect medical images to be stored in the simpler NIfTI format. Use [dcm2nii](https://www.nitrc.org/plugins/mwiki/index.php/dcm2nii:MainPage) for the conversion.
